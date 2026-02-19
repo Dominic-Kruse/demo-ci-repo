@@ -6,7 +6,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/server.js",
-    "test": "jest",
+    "test": "jest --detectOpenHandles",
     "migrate": "node-pg-migrate -j ts",
     "migrate:create": "node-pg-migrate create"
   },

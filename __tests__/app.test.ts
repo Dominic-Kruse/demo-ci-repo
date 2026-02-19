@@ -1,6 +1,6 @@
 import request from 'supertest';
-import app from '../app';
-import { pool } from '../db';
+import app from '../src/app';
+import { pool } from "../src/db";
 
 afterAll(async () => {
   // Close the database pool after tests to prevent hanging processes

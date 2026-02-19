@@ -1,4 +1,3 @@
-
 import express from 'express';
 import { pool } from './db';
 
@@ -12,6 +11,7 @@ app.get('/users', async (req, res) => {
   } catch (err) {
     res.status(500).json({ error: 'Database error' });
   }
+//   hello
 });
 
 export default app;
